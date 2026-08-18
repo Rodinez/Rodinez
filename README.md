@@ -3,7 +3,7 @@
 ### 🚀 Sobre Mim
 Profissional focado em **Dados**, transformando dados brutos em insights e soluções inteligentes.
 
-* 🔭 Atualmente trabalhando em: **Análise automática das ações brasileiras**
+* 🔭 Atualmente trabalhando em: **Análise Automática Das Ações Brasileiras**
 * 🌱 Aprendendo no momento: **AWS Glue / Athena**
 * 📬 Como me encontrar: **work.gabriel.andrade@gmail.com** ou no **[LinkedIn](https://www.linkedin.com/in/gabriel-andrade-65416784/)**
 
